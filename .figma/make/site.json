@@ -1,0 +1,10 @@
+{
+  "description": "Book barbershop services, manage appointments and payments, and coordinate schedules with customer and barber tools in one convenient app.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
